@@ -58,7 +58,12 @@ No. Restrictions only apply where content is written: the post editor for posts,
 
 Only top-level blocks that can be inserted are listed. Blocks registered only in JavaScript, without a PHP or block.json registration, can't be detected.
 
+== Screenshots ==
+
+1. The settings screen lists every block on your site with its status, category and source. Search, filter, and turn on Hide from inserter or Unregister for each block.
+2. Limit a restriction to certain post types. Here the Group block is hidden from the inserter in Pages, but stays available in Posts.
+3. Limit a restriction to certain user roles. Here Group is hidden from Editors, Authors, Contributors and Subscribers, while Administrators can still use it.
+
 == Changelog ==
 
-= 0.1.0 =
-* Initial release: settings screen with per-block hide, unregister, post type and role restrictions; category, source and status filters; bulk actions; `block_chaperone_settings` filter.
+View the full [changelog](https://github.com/troychaplin/block-chaperone/blob/main/CHANGELOG.md) on GitHub.

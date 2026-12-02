@@ -16,6 +16,8 @@ Prefix the change with one of these keywords:
 
 ## [Unreleased]
 
+## [1.0.0]
+
 ### Added
 
 -   Settings → Block Chaperone screen: a DataViews table of every top-level block, with search, status / category / source filters and bulk actions.
